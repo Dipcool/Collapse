@@ -1,0 +1,187 @@
+{
+ "generated": "2026-11-28 16:42",
+ "servers": {
+  "arz26": {
+   "name": "Faraway",
+   "updated": "2026-11-28 05:27",
+   "count": 35,
+   "check": "OK",
+   "complete": true
+  },
+  "arz31": {
+   "name": "Drake",
+   "updated": "2026-11-28 02:54",
+   "count": 51,
+   "check": "OK",
+   "complete": true
+  },
+  "arz32": {
+   "name": "Space",
+   "updated": "2026-11-27 14:21",
+   "count": 68,
+   "check": "OK",
+   "complete": true
+  },
+  "arz33": {
+   "name": "Home",
+   "updated": "2026-11-25 22:17",
+   "count": 59,
+   "check": "РАСХОЖДЕНИЕ: в списке 59, на странице 60 (-1)",
+   "complete": true
+  },
+  "arz30": {
+   "name": "Love",
+   "updated": "2026-11-27 22:52",
+   "count": 54,
+   "check": "OK",
+   "complete": true
+  },
+  "arz29": {
+   "name": "Mirage",
+   "updated": "2026-11-27 16:21",
+   "count": 42,
+   "check": "OK",
+   "complete": true
+  },
+  "arz28": {
+   "name": "Christmas",
+   "updated": "2026-11-27 16:06",
+   "count": 51,
+   "check": "OK",
+   "complete": true
+  },
+  "arz27": {
+   "name": "Bumble Bee",
+   "updated": "2026-11-28 03:53",
+   "count": 58,
+   "check": "OK",
+   "complete": true
+  },
+  "arz25": {
+   "name": "Yava",
+   "updated": "2026-11-28 09:25",
+   "count": 51,
+   "check": "OK",
+   "complete": true
+  },
+  "arz24": {
+   "name": "Wednesday",
+   "updated": "2026-11-16 03:15",
+   "count": 41,
+   "check": "РАСХОЖДЕНИЕ: в списке 41, на странице 42 (-1)",
+   "complete": true
+  },
+  "arz23": {
+   "name": "Holiday",
+   "updated": "2026-11-27",
+   "count": 0,
+   "check": "нет итога на странице",
+   "complete": false
+  },
+  "arz22": {
+   "name": "Sedona",
+   "updated": "2026-11-28 12:52",
+   "count": 41,
+   "check": "OK",
+   "complete": true
+  },
+  "arz21": {
+   "name": "Queen-Creek",
+   "updated": "2026-11-27 18:12",
+   "count": 36,
+   "check": "РАСХОЖДЕНИЕ: в списке 36, на странице 38 (-2)",
+   "complete": true
+  },
+  "arz20": {
+   "name": "Sun-City",
+   "updated": "2026-11-25",
+   "count": 31,
+   "check": "OK",
+   "complete": true
+  },
+  "arz19": {
+   "name": "Page",
+   "updated": "2026-11-22 15:49",
+   "count": 28,
+   "check": "OK",
+   "complete": true
+  },
+  "arz17": {
+   "name": "Show Low",
+   "updated": "2026-11-25",
+   "count": 34,
+   "check": "OK",
+   "complete": true
+  },
+  "arz16": {
+   "name": "Gilbert",
+   "updated": "2026-11-28 15:30",
+   "count": 31,
+   "check": "OK",
+   "complete": true
+  },
+  "arz15": {
+   "name": "Payson",
+   "updated": "2026-11-28",
+   "count": 36,
+   "check": "OK",
+   "complete": true
+  },
+  "arz14": {
+   "name": "Winslow",
+   "updated": "2026-11-21 15:57",
+   "count": 36,
+   "check": "OK",
+   "complete": true
+  },
+  "arz11": {
+   "name": "Prescott",
+   "updated": "2026-11-28 13:37",
+   "count": 36,
+   "check": "OK",
+   "complete": true
+  },
+  "arz9": {
+   "name": "Yuma",
+   "updated": "2026-11-28 15:30",
+   "count": 51,
+   "check": "OK",
+   "complete": true
+  },
+  "arz8": {
+   "name": "Red-Rock",
+   "updated": "2026-11-24 13:00",
+   "count": 60,
+   "check": "OK",
+   "complete": true
+  },
+  "arz6": {
+   "name": "Saint-Rose",
+   "updated": "",
+   "count": 31,
+   "check": "OK",
+   "complete": true
+  },
+  "arz5": {
+   "name": "Brainburg",
+   "updated": "2026-11-27 22:12",
+   "count": 59,
+   "check": "OK",
+   "complete": true
+  },
+  "arz3": {
+   "name": "Scottdale",
+   "updated": "2026-11-27 07:13",
+   "count": 29,
+   "check": "OK",
+   "complete": true
+  },
+  "arz2": {
+   "name": "Tucson",
+   "updated": "2026-11-26 19:29",
+   "count": 61,
+   "check": "OK",
+   "complete": true
+  }
+ }
+}
